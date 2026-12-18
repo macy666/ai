@@ -1,0 +1,14 @@
+{
+  "description": "Emberfall \u2014 an original, offline tactical card duel for desktop browsers.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "name": "emberfall",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test"
+  },
+  "version": "1.0.0"
+}
